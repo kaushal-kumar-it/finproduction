@@ -1,0 +1,17 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.pyo
+frontend/node_modules
+frontend/dist
+v2/tree.db
+v2/tree.db-wal
+v2/tree.db-shm
+data/
+.env
+pdfs/
+parsed_docs/
+v1/chunks/
+v1/chunks.jsonl
+*.ipynb

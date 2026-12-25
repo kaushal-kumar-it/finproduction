@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: finsight-web
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: FINSIGHT_DB_PATH
+        value: /app/data/tree.db
+      # Optional: set one of these in the Render dashboard so visitors don't need their own key
+      # - key: GEMINI_API_KEY
+      #   sync: false
+      # - key: GROQ_API_KEY
+      #   sync: false
+      # - key: OPENAI_API_KEY
+      #   sync: false
